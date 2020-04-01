@@ -27,3 +27,6 @@ For more information, see the docs:
 
 - MDX pages don't load layout for some reason so as a workaround I redundantly use Layout inside those MDX files.
 
+## ENV
+
+- Env vars did not loaded in `gatsby-config` for some reason.
