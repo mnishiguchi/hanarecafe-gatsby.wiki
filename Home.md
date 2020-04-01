@@ -30,3 +30,7 @@ For more information, see the docs:
 ## ENV
 
 - Env vars did not loaded in `gatsby-config` for some reason.
+
+## Suspence
+
+- React Suspence causes an error in server side rendering as of March 31, 2020 at 9:54:56 PM EDT
