@@ -34,3 +34,28 @@ For more information, see the docs:
 ## Suspence
 
 - React Suspence causes an error in server side rendering as of March 31, 2020 at 9:54:56 PM EDT
+
+## [ERROR] A plugin tried to update a node field that it doesn't own
+
+https://github.com/erikthedeveloper/erikaybar.name-gatsby/issues/3#issuecomment-482573760
+
+> if no slug property is provided in the index.md frontmatter, the directory name will be used as the slug.
+
+```
+"gatsby-node.js" threw an error while running the onCreateNode lifecycle:
+
+A plugin tried to update a node field that it doesn't own:
+
+Node id: c3b8f09d-05ce-549a-a739-ccb368b75ce1
+Plugin: default-site-plugin
+name: slug
+value: /cakes
+
+  56 |   if (node.internal.type === `MarkdownRemark`) {
+  57 |     const relativeFilePath = createFilePath({ node, getNode });
+> 58 |     createNodeField({
+     |     ^
+  59 |       node,
+  60 |       name: `slug`,
+  61 |       value: relativeFilePath,
+```
