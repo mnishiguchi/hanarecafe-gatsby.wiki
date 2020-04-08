@@ -59,3 +59,7 @@ value: /cakes
   60 |       name: `slug`,
   61 |       value: relativeFilePath,
 ```
+
+## gatsby-plugin-i18n
+
+- The page markdown pages are not loaded properly at the moment. Looks like always `*.en.md` files are loaded for some reason.
